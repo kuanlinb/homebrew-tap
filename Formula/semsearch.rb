@@ -1,15 +1,10 @@
 class Semsearch < Formula
   desc "Find files and apps on your Mac by describing them, in any language"
   homepage "https://github.com/kuanlinb/semsearch"
-  url "https://github.com/kuanlinb/semsearch/archive/refs/tags/v0.1.7.tar.gz"
-  sha256 "f106b837329f544447b7e8f0b1561aae0482ce8705c65c90a6fc3f4b1652fcea"
+  url "https://github.com/kuanlinb/semsearch/archive/refs/tags/v0.1.8.tar.gz"
+  sha256 "fc366578b9b17388a9b0eab00fdbadea3463a554d1953c69c873c43ae5ec0d36"
   license "MIT"
 
-  bottle do
-    root_url "https://github.com/kuanlinb/homebrew-tap/releases/download/semsearch-0.1.7"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "9848595768b2b08ca7c88100d82ce72f1ea5af4088d9dd72f64373cff639c429"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "7e26219fadc72614cd5953c76c6d4623f0b6e08cc575b254b99f6ae4ba50f0a7"
-  end
 
   depends_on arch: :arm64
   depends_on macos: :sonoma
