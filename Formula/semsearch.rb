@@ -5,6 +5,12 @@ class Semsearch < Formula
   sha256 "fc366578b9b17388a9b0eab00fdbadea3463a554d1953c69c873c43ae5ec0d36"
   license "MIT"
 
+  bottle do
+    root_url "https://github.com/kuanlinb/homebrew-tap/releases/download/semsearch-0.1.8"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "65cc950470fc0f32a2bbf0aba8ad6f1b203ab5210c8dc367a6dcc83ecba92c5c"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "4dced6e0526886c713118095cfdf35cdbb616b49555acf95a73576969897ba4b"
+  end
+
   depends_on arch: :arm64
   depends_on macos: :sonoma
   depends_on "python@3.12"
