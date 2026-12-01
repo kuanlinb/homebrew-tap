@@ -5,7 +5,6 @@ class Semsearch < Formula
   sha256 "fc366578b9b17388a9b0eab00fdbadea3463a554d1953c69c873c43ae5ec0d36"
   license "MIT"
 
-
   depends_on arch: :arm64
   depends_on macos: :sonoma
   depends_on "python@3.12"
