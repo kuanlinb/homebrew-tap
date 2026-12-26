@@ -1,8 +1,8 @@
 class Semsearch < Formula
   desc "Find files and apps on your Mac by describing them, in any language"
   homepage "https://github.com/kuanlinb/semsearch"
-  url "https://github.com/kuanlinb/semsearch/archive/refs/tags/v0.1.8.tar.gz"
-  sha256 "fc366578b9b17388a9b0eab00fdbadea3463a554d1953c69c873c43ae5ec0d36"
+  url "https://github.com/kuanlinb/semsearch/archive/refs/tags/v0.1.9.tar.gz"
+  sha256 "e58bf34560bf25acf8c0d832e1dcc4ce33192fc02adc0aea2d1c8edc65f2a6c9"
   license "MIT"
 
   bottle do
@@ -44,7 +44,7 @@ class Semsearch < Formula
     <<~EOS
       Finish the install (sets up the app, downloads the model on first run, starts it at login):
         semsearch-install
-      Run it again after `brew upgrade semsearch` (the app tells you when it is needed).
+      Run it again after `brew upgrade semsearch`.
       To remove SemSearch, run `semsearch-uninstall` before `brew uninstall semsearch`.
     EOS
   end
