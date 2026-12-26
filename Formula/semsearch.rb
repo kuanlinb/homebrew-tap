@@ -6,9 +6,9 @@ class Semsearch < Formula
   license "MIT"
 
   bottle do
-    root_url "https://github.com/kuanlinb/homebrew-tap/releases/download/semsearch-0.1.8"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "65cc950470fc0f32a2bbf0aba8ad6f1b203ab5210c8dc367a6dcc83ecba92c5c"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "4dced6e0526886c713118095cfdf35cdbb616b49555acf95a73576969897ba4b"
+    root_url "https://github.com/kuanlinb/homebrew-tap/releases/download/semsearch-0.1.9"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "336a96cc5151c9457f598b963f431bfd6e3f5c1b9bd5d045d67909a12d5297c4"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "c7d71cc0612a171bdd55abc6773ca890dfa66be8c699f49623de280df23ad261"
   end
 
   depends_on arch: :arm64
