@@ -1,8 +1,8 @@
 class Semsearch < Formula
   desc "Find files and apps on your Mac by describing them, in any language"
   homepage "https://github.com/kuanlinb/semsearch"
-  url "https://github.com/kuanlinb/semsearch/archive/refs/tags/v0.1.9.tar.gz"
-  sha256 "e58bf34560bf25acf8c0d832e1dcc4ce33192fc02adc0aea2d1c8edc65f2a6c9"
+  url "https://github.com/kuanlinb/semsearch/archive/refs/tags/v0.1.10.tar.gz"
+  sha256 "0297df2064a015fa16ce9ee66d54afb947c442b6817906f6cc163d5eb6912448"
   license "MIT"
 
   bottle do
